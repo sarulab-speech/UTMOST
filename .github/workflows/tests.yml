@@ -8,7 +8,7 @@ on:
 jobs:
   test:
     name: tests (Python ${{ matrix.python-version }})
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # Python 3.9 is not provided on newer runner images
     strategy:
       matrix:
         python-version: ["3.9", "3.12"]
