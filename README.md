@@ -5,12 +5,10 @@ Official implementation of **UTMOST: A Multi-Task Model for Assessing Emotional 
 UTMOST is a single model that returns quality MOS (qMOS), emotion-similarity MOS (eMOS),
 valence, arousal, dominance, and the perceived emotion category of the input speech.
 
-> **Model weights: coming soon.** The code is available now. The pretrained weights were trained
-> on the VoiceMOS Challenge 2026 Track 2 dataset, whose rights are held by the challenge organizers,
-> so we can release them only after the organizers make the dataset public. We will publish them on
-> the Hugging Face Hub ([`sarulab-speech/UTMOST`](https://huggingface.co/sarulab-speech/UTMOST)) as
-> soon as that happens. Until then, `utmost.load()` cannot download them. T02, our Track 2 submission
-> to the VoiceMOS Challenge 2026, will also be released in this repository.
+The pretrained weights are available on the Hugging Face Hub at
+[`sarulab-speech/UTMOST`](https://huggingface.co/sarulab-speech/UTMOST) and are downloaded
+automatically on first use. T02, our Track 2 submission to the VoiceMOS Challenge 2026, will also
+be released in this repository.
 
 ## Outputs
 
@@ -52,9 +50,8 @@ Python 3.9 or later and PyTorch 2.0 or later are required. On Windows, pip insta
 CPU-only build of PyTorch; to use an NVIDIA GPU, install a CUDA build first, for example
 `pip install torch --index-url https://download.pytorch.org/whl/cu130`.
 
-The model weights are downloaded from the Hugging Face Hub (`sarulab-speech/UTMOST`) on first
-use. If the repository requires access, log in first with `hf auth login`, or with
-`from huggingface_hub import login; login()` in Python.
+The model weights are downloaded from the Hugging Face Hub
+([`sarulab-speech/UTMOST`](https://huggingface.co/sarulab-speech/UTMOST)) on first use.
 
 ## Usage
 
@@ -111,7 +108,25 @@ utmost wavs/ --emotion-table emotions.txt -o scores.csv  # one "file.wav|Sad" pe
 }
 ```
 
+## Training data and acknowledgments
+
+UTMOST was trained on the VoiceMOS Challenge 2026 Track 2 dataset [1, 2]. The dataset contains
+natural speech from the ESD corpus [3] and speech from emotional TTS systems, with texts drawn from
+the ESD test split. We thank the VoiceMOS Challenge 2026 organizers for the dataset and the ESD
+authors for permission to release a model trained on ESD-based data. If you use UTMOST, please also
+cite these works.
+
+1. W.-C. Huang et al., "The VoiceMOS Challenge 2026: Evaluating speech enhancement, emotional TTS
+   and accented TTS systems," 2026.
+2. E. Cooper, X. Gao, T. Okamoto, T. Toda, N. Chen, and H. Kawai, "A large-scale dataset of listener
+   impressions of emotional TTS," in *Proc. Interspeech*, 2026, pp. 4265–4270.
+3. K. Zhou, B. Sisman, R. Liu, and H. Li, "Emotional voice conversion: Theory, databases and ESD,"
+   *Speech Communication*, vol. 137, pp. 1–18, 2022.
+
 ## License
 
-TBD (not yet decided). Third-party code and weights included in UTMOST keep their own licenses;
-see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+The UTMOST code and model weights are released under the
+[Creative Commons Attribution-NonCommercial 4.0 International License](LICENSE) (CC BY-NC 4.0):
+they may be used, shared, and adapted for non-commercial purposes with attribution. Third-party
+code and weights included in UTMOST keep their own licenses; see
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

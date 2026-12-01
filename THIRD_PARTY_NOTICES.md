@@ -1,7 +1,8 @@
 # Third-party notices
 
 UTMOST includes code and weights from the following projects. These licenses apply to the listed
-third-party components only; the license for UTMOST itself is TBD. The license texts are in
+third-party components only; UTMOST itself is licensed under CC BY-NC 4.0 (see [`LICENSE`](LICENSE)).
+The license texts are in
 [`licenses/`](licenses/).
 
 | Component              | Used in UTMOST                                                        | Source                                                                  | License                                                                             |

@@ -8,6 +8,7 @@ version = "0.1.0"
 description = "UTMOST: a multi-task model for assessing emotional speech synthesis"
 readme = "README.md"
 requires-python = ">=3.9"
+license = "CC-BY-NC-4.0"
 license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md", "licenses/*"]
 authors = [
     { name = "Joonyong Park" }, { name = "Hounsu Kim" }, { name = "Yoonjeong Park" }, { name = "Ryota Kawamatsu" },

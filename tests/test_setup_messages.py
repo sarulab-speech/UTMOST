@@ -23,7 +23,7 @@ def test_private_repository_error_explains_login(monkeypatch):
         raise RepositoryNotFoundError("401 Unauthorized")
 
     monkeypatch.setattr(hub, "hf_hub_download", fail)
-    with pytest.raises(RuntimeError, match="not public yet.*hf auth login"):
+    with pytest.raises(RuntimeError, match="sarulab-speech/UTMOST.*hf auth login"):
         api._resolve_files("sarulab-speech/UTMOST", "fp16", None)
     with pytest.raises(RuntimeError, match="other/repo.*hf auth login"):
         api._resolve_files("other/repo", "fp16", None)

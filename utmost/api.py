@@ -60,13 +60,6 @@ def _resolve_files(name_or_path: str | os.PathLike, precision: str, revision: st
                 "log in with an account that can read it: run `hf auth login`, "
                 "run `from huggingface_hub import login; login()` in Python, or set HF_TOKEN."
             )
-            if str(name_or_path) == DEFAULT_REPO:
-                raise RuntimeError(
-                    "The UTMOST weights are not public yet. They were trained on the VoiceMOS Challenge 2026 "
-                    "Track 2 dataset, whose rights are held by the challenge organizers, and will be released at "
-                    f"https://huggingface.co/{DEFAULT_REPO} once the organizers make the dataset public. "
-                    f"If you have been given access, {login}"
-                ) from err
             raise RuntimeError(
                 f"Cannot access the Hugging Face repository {str(name_or_path)!r} (HTTP {status}). "
                 f"If it is private, {login}"
