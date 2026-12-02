@@ -1,13 +1,20 @@
 # UTMOST
 
-Official implementation of **UTMOST: A Multi-Task Model for Assessing Emotional Speech Synthesis**.
+[![arXiv](https://img.shields.io/badge/arXiv-2612.00824-b31b1b.svg)](https://arxiv.org/abs/2612.00824)
+[![Model](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-ffd21e)](https://huggingface.co/sarulab-speech/UTMOST)
+[![Demo](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Demo-blue)](https://huggingface.co/spaces/sarulab-speech/UTMOST-demo)
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE)
+
+Official implementation of
+[**UTMOST: A Multi-Task Model for Assessing Emotional Speech Synthesis**](https://arxiv.org/abs/2612.00824).
 
 UTMOST is a single model that returns quality MOS (qMOS), emotion-similarity MOS (eMOS),
 valence, arousal, dominance, and the perceived emotion category of the input speech.
 
 The pretrained weights are available on the Hugging Face Hub at
 [`sarulab-speech/UTMOST`](https://huggingface.co/sarulab-speech/UTMOST) and are downloaded
-automatically on first use. T02, our Track 2 submission to the VoiceMOS Challenge 2026, will also
+automatically on first use. An online demo is available at
+[`sarulab-speech/UTMOST-demo`](https://huggingface.co/spaces/sarulab-speech/UTMOST-demo). T02, our Track 2 submission to the VoiceMOS Challenge 2026, will also
 be released in this repository.
 
 ## Outputs
@@ -100,11 +107,14 @@ utmost wavs/ --emotion-table emotions.txt -o scores.csv  # one "file.wav|Sad" pe
 ## Citation
 
 ```bibtex
-@misc{utmost,
-  title  = {{UTMOST}: A Multi-Task Model for Assessing Emotional Speech Synthesis},
-  author = {Park, Joonyong and Kim, Hounsu and Park, Yoonjeong and Kawamatsu, Ryota and
-            Nakata, Wataru and Saito, Yuki and Fukayama, Satoru and Nam, Juhan},
-  note   = {Under review}
+@misc{park2026utmost,
+  title         = {{UTMOST}: A Multi-Task Model for Assessing Emotional Speech Synthesis},
+  author        = {Park, Joonyong and Kim, Hounsu and Park, Yoonjeong and Kawamatsu, Ryota and
+                   Nakata, Wataru and Saito, Yuki and Fukayama, Satoru and Nam, Juhan},
+  year          = {2026},
+  eprint        = {2612.00824},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.SD}
 }
 ```
 
