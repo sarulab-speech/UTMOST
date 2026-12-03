@@ -120,11 +120,11 @@ utmost wavs/ --emotion-table emotions.txt -o scores.csv  # one "file.wav|Sad" pe
 
 ## Training data and acknowledgments
 
-UTMOST was trained on the VoiceMOS Challenge 2026 Track 2 dataset [1, 2]. The dataset contains
-natural speech from the ESD corpus [3] and speech from emotional TTS systems, with texts drawn from
-the ESD test split. We thank the VoiceMOS Challenge 2026 organizers for the dataset and the ESD
-authors for permission to release a model trained on ESD-based data. If you use UTMOST, please also
-cite these works.
+UTMOST was trained on data including natural speech from the ESD corpus [3] and speech from
+emotional TTS systems [2], with texts drawn from the ESD test split, following the VoiceMOS
+Challenge 2026 Track 2 protocol [1]. We thank the VoiceMOS Challenge 2026 organizers for the
+dataset and the ESD authors for permission to release a model trained on ESD-based data. If you use
+UTMOST, please also cite these works.
 
 1. W.-C. Huang et al., "The VoiceMOS Challenge 2026: Evaluating speech enhancement, emotional TTS
    and accented TTS systems," 2026.
